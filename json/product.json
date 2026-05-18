@@ -1,0 +1,199 @@
+[
+{
+"filter_id":1,
+"products":[{
+             "product_id":10,
+             "product_name":"Dishwasher",
+             "imgSrc":"../img/Dishwasher.avif",
+             "price":43850
+             },
+             {
+             "product_id":11,
+             "product_name":"Fan",
+             "imgSrc":"../img/fan.webp",
+             "price":3500
+             },
+             {
+             "product_id":12,
+             "product_name":"Induction stove",
+             "imgSrc":"../img/Induction stove.png",
+             "price":2745
+             },
+             {
+             "product_id":13,
+             "product_name":"Mixer",
+             "imgSrc":"../img/mixer.webp",
+             "price":4539
+             },
+             {
+             "product_id":14,
+             "product_name":"Water Heater",
+             "imgSrc":"../img/water heater.jpg",
+             "price":8884
+             },
+             {
+             "product_id":15,
+             "product_name":"Microwave Oven",
+             "imgSrc":"../img/oven.jpg",
+             "price":16990
+             }]
+ },
+ {
+ "filter_id":2,
+ "products":[{
+            "product_id":16,
+            "product_name":"Blazer",
+            "imgSrc":"../img/blazer.webp",
+            "price":3494
+            },
+            {
+            "product_id":17,
+            "product_name":"Jacket",
+            "imgSrc":"../img/jacket.jpg",
+            "price":1000
+            },
+            {
+            "product_id":18,
+            "product_name":"Jeans",
+            "imgSrc":"../img/jeans.jpg",
+            "price":849
+            },
+            {
+            "product_id":19,
+            "product_name":"Shirt",
+            "imgSrc":"../img/shirt.webp",
+            "price":650
+            },
+            {
+            "product_id":20,
+            "product_name":"Sweatshirt",
+            "imgSrc":"../img/Sweatshirt.avif",
+            "price":899
+            },
+            {
+            "product_id":21,
+            "product_name":"Track Pant",
+            "imgSrc":"../img/track pants.jpg",
+            "price":450
+            }]
+            
+ },
+ {
+ "filter_id":3,
+ "products":[{
+             "product_id":22,
+             "product_name":"Ball Gown",
+             "imgSrc":"../img/ball gown.jpg",
+             "price":6450
+             },
+             {
+             "product_id":23,
+             "product_name":"Salwar",
+             "imgSrc":"../img/salwar.png",
+             "price":2000
+             },
+             {
+             "product_id":24,
+             "product_name":"Saree",
+             "imgSrc":"../img/saree.webp",
+             "price":1499
+             },
+             {
+             "product_id":25,
+             "product_name":"Palazzo",
+             "imgSrc":"../img/palazzo.avif",
+             "price":499
+             },
+             {
+             "product_id":26,
+             "product_name":"Kurti",
+             "imgSrc":"../img/kurti.jpg",
+             "price":540
+             },
+             {
+             "product_id":27,
+             "product_name":"Shrug",
+             "imgSrc":"../img/shrug.jpg",
+             "price":407
+             }]
+ },
+ {
+ "filter_id":4,
+ "products":[{
+              "product_id":28,
+              "product_name":"Corn Flakes",
+              "imgSrc":"../img/Corn Flakes.webp",
+              "price":151
+              },
+              {
+              "product_id":29,
+              "product_name":"Ferrero Rocher",
+              "imgSrc":"../img/ferrero rocher.jpg",
+              "price":770
+              },
+              {
+              "product_id":30,
+              "product_name":"Fried Chicken",
+              "imgSrc":"../img/kfc.jpg",
+              "price":499
+              },
+              {
+              "product_id":31,
+              "product_name":"Milk Shake",
+              "imgSrc":"../img/milk shake.jpg",
+              "price":40
+              },
+              {
+              "product_id":32,
+              "product_name":"Maggi",
+              "imgSrc":"../img/maggi.webp",
+              "price":80
+              },
+              {
+              "product_id":33,
+              "product_name":"Momos",
+              "imgSrc":"../img/momos.jpg",
+              "price":90
+              }]
+ },
+ {
+ "filter_id":5,
+ "products":[{
+              "product_id":34,
+              "product_name":"Atomic Habits",
+              "imgSrc":"../img/atomic habits.webp",
+              "price":194
+              },
+              {
+              "product_id":35,
+              "product_name":"fluid Mechanics & space ",
+              "imgSrc":"../img/fluid and space technology.jpg",
+              "price":650
+              },
+              {
+              "product_id":36,
+              "product_name":"Harry Potter",
+              "imgSrc":"../img/harry potter.jpg",
+              "price":354
+              },
+              {
+              "product_id":37,
+              "product_name":"The Jungle Books",
+              "imgSrc":"../img/the jungle book.jpeg",
+              "price":174
+              },
+              {
+              "product_id":38,
+              "product_name":"Think and Grow Rich",
+              "imgSrc":"../img/Think and Grow Rich.jpg",
+              "price":106
+              },
+              {
+              "product_id":39,
+              "product_name":"You can win",
+              "imgSrc":"../img/you can win.jpg",
+              "price":148
+              }]
+ 
+}
+]
